@@ -1,0 +1,12 @@
+C:\Users\J1039794\RiderProjects\BlazorWasmMinimal\BlazorWasmMinimal\obj\Release\net10.0\wasm\for-publish\aot-in\System.Collections.dll
+13C958A3-3CCB-4F18-9C2E-EE972CE238D9
+6000001
+6000002
+6000004
+6000005
+6000006
+6000007
+6000008
+6000009
+600000a
+600000b
